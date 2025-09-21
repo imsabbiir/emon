@@ -1,9 +1,11 @@
-import React from 'react'
+import React from "react";
 
-function Title() {
+function Title({first, second}) {
   return (
-    <div>Title</div>
-  )
+    <h2 className="text-center text-white text-5xl font-bold">
+        {first} <span className="text-[#00acf4]"> {second}</span>
+      </h2>
+  );
 }
 
-export default Title
+export default Title;

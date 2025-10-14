@@ -41,15 +41,15 @@ function Home() {
             </motion.div>
 
             {/* Paragraph */}
-            <motion.p
-              className="py-6 max-w-xl mx-auto md:mx-0 text-[#eee] text-sm sm:text-base md:text-lg"
+            <motion.p 
+              className="text-sm sm:text-base font-thin text-justify"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              transition={{ delay: 1, duration: 1 }}
+              transition={{ delay: 1, duration: 1 }} 
             >
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo, minus laudantium eos labore enim in dignissimos quidem, error, vel quasi blanditiis laborum corporis reiciendis! Culpa, assumenda modi.
+              I am a passionate <span className="text-cyan-400 font-semibold">Graphics Designer</span> who creates <span className="text-cyan-400 font-semibold">modern</span> and <span className="text-cyan-400 font-semibold">eye-catching</span> designs that help brands stand out. I combine creativity with strategy to deliver visuals that leave a lasting impact.
             </motion.p>
-
+            
             {/* Buttons */}
             <motion.div
               className="flex flex-col sm:flex-row gap-4 sm:gap-5 justify-center md:justify-start mt-4"
